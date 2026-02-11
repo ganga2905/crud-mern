@@ -1,0 +1,66 @@
+/* Page Wrapper */
+body {
+    background-color: #f4f6f9;
+}
+
+/* Add Button */
+a {
+    text-decoration: none;
+    padding: 8px 15px;
+    background-color: #4facfe;
+    color: white;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+a:hover {
+    background-color: #00c6ff;
+}
+
+/* Table Styling */
+table {
+    width: 80%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Table Header */
+thead {
+    background-color: #4facfe;
+    color: white;
+}
+
+th {
+    padding: 12px;
+    text-align: center;
+}
+
+/* Table Body */
+td {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Hover Effect */
+tbody tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* Delete Button */
+.tbtn {
+    padding: 6px 12px;
+    background-color: crimson;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.tbtn:hover {
+    background-color: darkred;
+}
